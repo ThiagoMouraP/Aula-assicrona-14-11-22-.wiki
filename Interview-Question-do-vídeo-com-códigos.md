@@ -1,4 +1,4 @@
-Arrays Interview Question:
+**Arrays Interview Question**:
 Given an integer array that contains the elements 1 to 100.
 How to find the missing element?
 
@@ -9,7 +9,7 @@ Solution 2:
 Calculate the sum of all the numbers, and compare it with the expected sum. The difference between the two is the missing element.
 
 
-Stacks & Queues Interview Question
+**Stacks & Queues Interview Question**
 Why and when should you use Stack or Queue instead of Arrays  or List?
 
 Solution:
@@ -20,7 +20,7 @@ save time when debugging because you won’t have to wonder if someone randomly 
 Why are Stack or Queue useful in terms of time complexity? 
 Adding or removing items in Stack and queue takes constant time, because you know exactly where they are located!
 
-Hash Table Interview Question
+**Hash Table Interview Question**
 Given an array of integers nums and an integer target, returns indices of the two numbers that they add up to target.
 You may assume that each input would have exactly one solution, and you may not use same element twice.
 You can return the answer in any order. 
@@ -42,7 +42,7 @@ Example 3:
 Input: nums = [3, 3], target = 6
 Output: [1, 2]
 
-Hash Table Interview Question (Space & Time Complexity)
+**Hash Table Interview Question (Space & Time Complexity)**
 Time Complexity:
 The efficiency of an algorithm
 As the length of the input increases, how does it affect the efficiency of an algorithm?
@@ -74,7 +74,7 @@ class Solution {
     }
 
 
-Linked List Interview Question
+**Linked List Interview Question**
 Delete all duplicate elements in a linked list
 
 Assumption:
@@ -99,7 +99,7 @@ public class Solution {
 	}
 }
 
-Trees Interview Question
+**Trees Interview Question**
 
 Given the root of a binary search tree, and a integer k, return the k^th smallest value (indexed) of all the values of the nodes in the tree.
 
